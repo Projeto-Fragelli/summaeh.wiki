@@ -1,10 +1,22 @@
 ## Projeto Summaeh
 
-* [Protótipos]()
-* [Documento de Visão]()
-* [Metodologia (Modelagem)](https://github.com/Projeto-Fragelli/summaeh/wiki/Modelagem-Metodol%C3%B3gica)
-* [Banco de Dados]()
-* [Backlog do Produto (Estórias de Usuário)]()
-* [Rastreabilidade de Requisitos]()
-* [Documento de Qualidade]()
+### Primeira Etapa
+
 * [Cronograma]()
+* [Modelagem Metodológica](https://github.com/Projeto-Fragelli/summaeh/wiki/Modelagem-Metodol%C3%B3gica)
+* [Rastreabilidade de Requisitos]()
+
+### Segunda Etapa
+
+* [Documento de Visão]()
+* [Documento de Qualidade]()
+* [Documento de Arquitetura]()
+  * [Modelo de Banco de Dados]()
+  * [Diagrama de Classes]()
+* [Protótipos]()
+
+### Terceira Etapa
+
+* [Backlog do Produto]()
+
+
