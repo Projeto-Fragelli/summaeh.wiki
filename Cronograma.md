@@ -9,3 +9,9 @@
 <p align="justify"> O projeto como um todo é dividido em duas partes: <i>Construção</i> e <i>Aplicação</i>, onde a primeira etapa será quando o sistema será construído, propriamente dito, e a segunda será a disseminação do mesmo e o estudo por parte da utilização do sistema. (<i>OBS:</i> a segunda etapa não está descrita ainda pois faltam dados relativos por parte do cliente). </p>
 
 ![Modelagem](https://raw.githubusercontent.com/wiki/Projeto-Fragelli/summaeh/images/cro1.png)
+
+![Modelagem](https://raw.githubusercontent.com/wiki/Projeto-Fragelli/summaeh/images/cro1.png)
+
+![Modelagem](https://raw.githubusercontent.com/wiki/Projeto-Fragelli/summaeh/images/cro1.png)
+
+![Modelagem](https://raw.githubusercontent.com/wiki/Projeto-Fragelli/summaeh/images/cro1.png)
