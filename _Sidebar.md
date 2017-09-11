@@ -5,6 +5,8 @@
 * [Cronograma](https://github.com/Projeto-Fragelli/summaeh/wiki/Cronograma)
 * [Modelagem Metodológica](https://github.com/Projeto-Fragelli/summaeh/wiki/Modelagem-Metodol%C3%B3gica)
 * [Rastreabilidade de Requisitos]()
+* [Planejamento da Release](https://github.com/Projeto-Fragelli/summaeh/wiki/Planejamento-da-Release)
+
 
 ### Segunda Etapa
 
