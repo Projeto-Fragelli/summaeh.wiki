@@ -4,7 +4,7 @@
 
 * [Cronograma](https://github.com/Projeto-Fragelli/summaeh/wiki/Cronograma)
 * [Modelagem Metodológica](https://github.com/Projeto-Fragelli/summaeh/wiki/Modelagem-Metodol%C3%B3gica)
-* [Rastreabilidade de Requisitos]()
+* [Rastreabilidade de Requisitos](https://github.com/Projeto-Fragelli/summaeh/wiki/Rastrabilidade-dos-Requisitos)
 * [Planejamento da Release](https://github.com/Projeto-Fragelli/summaeh/wiki/Planejamento-da-Release)
 
 
