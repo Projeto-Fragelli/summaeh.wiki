@@ -9,7 +9,7 @@
 ### Segunda Etapa
 
 * [Documento de Visão]()
-* [Documento de Qualidade]()
+* [Documento de Qualidade](https://github.com/Projeto-Fragelli/summaeh/wiki/Documento-de-Qualidade)
 * [Documento de Arquitetura]()
   * [Modelo de Banco de Dados]()
   * [Diagrama de Classes]()
