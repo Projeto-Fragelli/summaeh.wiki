@@ -10,7 +10,7 @@
 
 ### Segunda Etapa
 
-* [Documento de Visão]()
+* [Documento de Visão](https://github.com/Projeto-Fragelli/summaeh/wiki/Documento-de-Visão)
 * [Documento de Qualidade](https://github.com/Projeto-Fragelli/summaeh/wiki/Documento-de-Qualidade)
 * [Documento de Arquitetura]()
   * [Modelo de Banco de Dados]()
