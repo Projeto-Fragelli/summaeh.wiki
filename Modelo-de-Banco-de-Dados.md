@@ -1,3 +1,9 @@
+## Histórico de Versão
+
+| Data       | Versão | Descrição | Autor             |
+|------------|--------|-----------|-------------------|
+| 2017/09/22 | 1.0    | d7d30cb   | Guilherme Augusto |
+
 ## Índice
 
 [1. Modelagem Conceitual](#1-modelagem-conceitual)  
