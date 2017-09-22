@@ -13,7 +13,7 @@
 * [Documento de Visão](https://github.com/Projeto-Fragelli/summaeh/wiki/Documento-de-Visão)
 * [Documento de Qualidade](https://github.com/Projeto-Fragelli/summaeh/wiki/Documento-de-Qualidade)
 * [Documento de Arquitetura]()
-  * [Modelo de Banco de Dados]()
+  * [Modelo de Banco de Dados](https://github.com/Projeto-Fragelli/summaeh/wiki/Modelo-de-Banco-de-Dados)
   * [Diagrama de Classes]()
 * [Protótipos]()
 
