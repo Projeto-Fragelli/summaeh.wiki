@@ -42,11 +42,11 @@
 |Usuário|Descrição|
 | :---: |  :---:  |
 |*Usuário*|Qualquer pessoa que acessa o sistema, não precisando estar logado no mesmo.|
-|*Superusuário*|Aquela pessoa que tem acesso total ao sistema, no caso os desenvolvedores (*Guilherme Augusto*,*Lorrany Azevedo* e *Matheus Figueiredo*), o orientador (Fábio Macêdo) e o cliente (Ricardo Fragelli).|
+|*Superusuário*|Aquela pessoa que tem acesso total ao sistema, no caso os desenvolvedores (*Guilherme Augusto*, *Lorrany Azevedo* e *Matheus Figueiredo*), o orientador (Fábio Macêdo) e o cliente (Ricardo Fragelli).|
 |*Participante*|Aquela pessoa que participa de um evento no sistema.|
 |*Organizador*|Aquela pessoa que cria e administra um evento no sistema.|
 |*Administrador*||
-|*Desenvolvedor*|Aquela pessoa que está desenvolvendo o sistema com os novos requisitos propostos para o sistema, no caso os alunos *Guilherme Augusto*,*Lorrany Azevedo* e *Matheus Figueiredo**.|
+|*Desenvolvedor*|Aquela pessoa que está desenvolvendo o sistema com os novos requisitos propostos para o sistema, no caso os alunos *Guilherme Augusto*, *Lorrany Azevedo* e *Matheus Figueiredo*.|
 |*Cliente*|Aquela pessoa que solicitou o desenvolvimento do sistema, no caso o professor *Ricardo Fragelli*.|
 
 ## Pontuação Final
