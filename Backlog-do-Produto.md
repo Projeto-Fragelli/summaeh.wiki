@@ -14,7 +14,7 @@
 | <b><i>US10</i></b> | Eu, como usuário, desejo fazer uma denúncia a determinado vídeo. |  | |
 | <b><i>US11</i></b> | Eu, como participante, desejo ser informado caso um de meus vídeos receba uma denúncia. |  | |
 | <b><i>US12</i></b> | Eu, como organizador, desejo ser informado caso algum vídeo relacionado ao meu evento receba uma denúncia. |  | |
-| <b><i>US13</i></b> | **Ordenação de vídeos (melhores)** **RF09** |  | |
+| <b><i>US13</i></b> | Eu, como usuário, desejo visualizar os vídeos cadastrados em  uma ordem específica. |  | |
 | <b><i>US14</i></b> | Eu, como participante, desejo editar os vídeos que enviei. |  | |
 | <b><i>US15</i></b> | Eu, como organizador, desejo editar os vídeos enviados ao evento por mim organizado. |  | |
 | <b><i>US16</i></b> | Eu, como organizador, desejo excluir qualquer vídeo enviado ao evento que criei. |  | |
@@ -22,11 +22,6 @@
 | <b><i>US18</i></b> | Eu, como administrador, desejo editar qualquer vídeo enviado. |  | |
 | <b><i>US19</i></b> | Eu, como usuário, desejo avaliar qualquer vídeo enviado. |  | |
 | <b><i>US20</i></b> | Eu, como usuário, desejo enviar um vídeo resposta a qualquer vídeo enviado. |  | |
-| <b><i>US21</i></b> |  |  | |
-| <b><i>US22</i></b> |  |  | |
-| <b><i>US23</i></b> |  |  | |
-
-
 
 
 ## Estórias Técnicas
@@ -40,11 +35,19 @@
 | <b><i>TS05</i></b> | Eu, como cliente, desejo que as avaliações sejam feitas de forma característica do evento (chapéus). | |  |
 | <b><i>TS06</i></b> | Eu, como desenvolvedor, desejo padronizar os textos do site. | |  |
 | <b><i>TS07</i></b> | Eu, como desenvolvedor, desejo reorganizar as informações de perfil do usuário. | |  |
-| <b><i>TS08</i></b> |  | |  |
-| <b><i>TS09</i></b> |  | |  |
-| <b><i>TS10</i></b> |  | |  |
-| <b><i>TS11</i></b> |  | |  |
 
+
+### Tipos de Usuários
+
+|Usuário|Descrição|
+| :---: |  :---:  |
+|*Usuário*|Qualquer pessoa que acessa o sistema, não precisando estar logado no mesmo.|
+|*Superusuário*|Aquela pessoa que tem acesso total ao sistema, no caso os desenvolvedores (*Guilherme Augusto*,*Lorrany Azevedo* e *Matheus Figueiredo*), o orientador (Fábio Macêdo) e o cliente (Ricardo Fragelli).|
+|*Participante*|Aquela pessoa que participa de um evento no sistema.|
+|*Organizador*|Aquela pessoa que cria e administra um evento no sistema.|
+|*Administrador*||
+|*Desenvolvedor*|Aquela pessoa que está desenvolvendo o sistema com os novos requisitos propostos para o sistema, no caso os alunos *Guilherme Augusto*,*Lorrany Azevedo* e *Matheus Figueiredo**.|
+|*Cliente*|Aquela pessoa que solicitou o desenvolvimento do sistema, no caso o professor *Ricardo Fragelli*.|
 
 ## Pontuação Final
 
