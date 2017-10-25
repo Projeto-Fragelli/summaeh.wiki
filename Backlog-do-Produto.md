@@ -4,7 +4,7 @@
 | :---: | --- |  :---: | :---: |
 | <b><i>US01</i></b> | Eu, como usuário, desejo fazer cadastro no site de modo que eu consiga acessá-lo com meus dados. |  | |
 | <b><i>US02</i></b> | Eu, como superusuário, desejo realizar meu login através do próprio site. |  | |
-| <b><i>US03</i></b> | **Cadastro de evento por qlqr usuário. Como proceder?** **RF04** |  | |
+| <b><i>US03</i></b> | Eu, como usuário, desejo poder criar um evento summaeh a qualquer momento. |  | |
 | <b><i>US04</i></b> | Eu, como usuário, desejo fazer meu login pelo site. |  | |
 | <b><i>US05</i></b> | Eu, como usuário, desejo participar de qualquer summaeh. |  | |
 | <b><i>US06</i></b> | Eu, como participante, desejo poder enviar um vídeo ao evento o qual estou participando. |  | |
