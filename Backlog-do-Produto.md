@@ -23,6 +23,7 @@
 | <b><i>US19</i></b> | Eu, como usuário, desejo avaliar qualquer vídeo enviado. | 3 | |
 | <b><i>US20</i></b> | Eu, como usuário, desejo enviar um vídeo resposta a qualquer vídeo enviado. | 5 | |
 | <b><i>US21</i></b> | Eu, como usuário, desejo enviar um vídeo comentário a qualquer vídeo enviado. | 5 | |
+| <b><i>US22</i></b> | Eu, como usuário, desejo fazer login no sistema com a minha conta do *Facebook* ou do *Google*. | 5 | |
 
 
 ## Estórias Técnicas
